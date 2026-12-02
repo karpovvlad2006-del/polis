@@ -1,0 +1,14 @@
+.env
+.env.production
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/index/
+data/textbooks/raw/
+data/polis_state.json
+data/public_url.txt
+data/*.db
+release/
+*.log

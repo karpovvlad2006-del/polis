@@ -1,0 +1,24 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+fileWatcherType = "none"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[logger]
+level = "warning"
+
+[theme]
+base = "dark"
+primaryColor = "#21A038"
+backgroundColor = "#08131F"
+secondaryBackgroundColor = "#12233A"
+textColor = "#E6F1FF"
+font = "sans serif"
